@@ -7,7 +7,7 @@ dependencies = [
     "fastapi",
     "uvicorn",
     "python-dotenv",
-    "pipecat-ai[webrtc,daily,deepgram,cartesia,silero]>=0.0.102",
+    "pipecat-ai[webrtc,daily,deepgram,cartesia,silero]>=1.6.0",
     "strands-agents",
 ]
 
